@@ -1,0 +1,57 @@
+.clock {
+  width: 270px;
+  height: 270px;
+  border: 8px solid #333;
+  border-radius: 50%;
+  margin: 50px auto;
+  position: relative;
+  background: #fdfdfd;
+}
+
+.numbers span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: rotate(calc(30deg * var(--i))) translateY(-110px) rotate(calc(-30deg * var(--i)));
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.hand {
+  position: absolute;
+  background: black;
+  transform-origin: bottom;
+  left: 50%;
+  transform: translateX(-50%) rotate(90deg);
+}
+
+.hour {
+  width: 6px;
+  height: 60px;
+  top: 75px;
+}
+
+.minute {
+  width: 4px;
+  height: 85px;
+  top: 55px;
+}
+
+.second {
+  width: 2px;
+  height: 100px;
+  top: 40px;
+  background: red;
+}
+
+.center {
+  width: 14px;
+  height: 14px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
